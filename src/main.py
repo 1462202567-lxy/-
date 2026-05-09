@@ -229,9 +229,11 @@ class WeChatAssistantApp:
         messagebox.showinfo("导出成功", f"结果已保存到：{save_path}")
 
 
-def main():
+def main() -> None:
+    """Application entry point for direct execution."""
     root = tk.Tk()
-    app = WeChatAssistantApp(root)
+    root.deiconify()
+    WeChatAssistantApp(root)
     root.mainloop()
 
 
